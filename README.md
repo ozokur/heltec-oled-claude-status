@@ -5,9 +5,7 @@
 Mac'te çalan **sistem sesini** gerçek zamanlı spektrum (FFT) olarak Heltec ESP'nin
 dahili OLED ekranında **~60 fps** gösterir.
 
-<!-- Demo: kendi kaydını docs/demo.gif olarak ekleyip aşağıdaki satırı yorumdan çıkar -->
-<!-- ![Demo](docs/demo.gif) -->
-*Demo videosu yakında — Reels kaydı `docs/demo.gif` olarak eklenecek.*
+**🎬 Demo:** [Instagram Reels'te izle](https://www.instagram.com/reel/DaLUpkggWRe/)
 
 > **İki mod var:** (1) müzik spektrumu / VU metre, (2) **Claude durum ekranı** —
 > Claude Code'un anlık durumunu (thinking / needs-you / 5 saatlik limit sayacı)

@@ -5,9 +5,7 @@
 Shows your Mac's **system audio** as a real-time spectrum (FFT) on the Heltec
 ESP32's built-in OLED at **~60 fps**.
 
-<!-- Demo: add your own recording as docs/demo.gif and uncomment the line below -->
-<!-- ![Demo](docs/demo.gif) -->
-*Demo video coming soon — the Reels clip will be added as `docs/demo.gif`.*
+**🎬 Demo:** [Watch on Instagram Reels](https://www.instagram.com/reel/DaLUpkggWRe/)
 
 > **Two modes:** (1) music spectrum / VU meter, (2) **Claude status screen** —
 > shows Claude Code's live state (thinking / needs-you / 5-hour limit timer) on the
